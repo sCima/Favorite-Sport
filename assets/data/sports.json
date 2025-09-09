@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Futebol",
+    "description": "O esporte mais popular do mundo, jogado com uma bola entre duas equipes de onze jogadores.",
+    "image": "assets/images/soccer-player.png",
+    "popularity": "Muito Alta"
+  },
+  {
+    "id": 2,
+    "name": "Basquete",
+    "description": "Um jogo disputado entre duas equipes de cinco jogadores, onde o objetivo é arremessar a bola em uma cesta.",
+    "image": "assets/images/basketball.png",
+    "popularity": "Alta"
+  },
+  {
+    "id": 3,
+    "name": "Vôlei",
+    "description": "Esporte jogado por duas equipes em uma quadra dividida por uma rede, o objetivo é passar a bola por cima da rede.",
+    "image": "assets/images/volleyball.png",
+    "popularity": "Média"
+  },
+  {
+    "id": 4,
+    "name": "Tênis",
+    "description": "Um esporte de raquete que pode ser jogado individualmente contra um único adversário ou entre duas equipes de dois jogadores cada.",
+     "image": "assets/images/tennis.png",
+    "popularity": "Média"
+  }
+]
